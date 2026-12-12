@@ -6,3 +6,8 @@ datasets/
 *.pth
 user_scan_history.json
 .env
+models/*.pth
+backend/data/*.json
+backend/data/uploads/
+.venv/
+__pycache__/
