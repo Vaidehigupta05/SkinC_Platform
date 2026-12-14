@@ -9,5 +9,3 @@ user_scan_history.json
 models/*.pth
 backend/data/*.json
 backend/data/uploads/
-.venv/
-__pycache__/
